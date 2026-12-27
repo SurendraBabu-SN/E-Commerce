@@ -1,0 +1,25 @@
+/* Small additions on top of Bootstrap 6 */
+:root { color-scheme: light; }
+.top-bar { border-bottom: 1px solid #dfe3e8; background: #fff; }
+.top-bar a { text-decoration: none; }
+.top-bar .active { font-weight: 600; }
+.product-picture {
+  display: grid; place-items: center; height: 9rem; font-size: 3.5rem;
+  background: #eef4fb; color: #22588f; border-radius: .5rem;
+}
+.summary { position: sticky; top: 1rem; }
+.pay-option {
+  display: flex; gap: .75rem; align-items: center; padding: .85rem 1rem;
+  border: 1px solid #ccd3db; border-radius: .5rem; cursor: pointer;
+}
+.pay-option:has(input:checked) { border-color: #22588f; background: #eef4fb; }
+.pay-option i { font-size: 1.4rem; color: #22588f; }
+.money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.narrow { max-width: 34rem; margin-inline: auto; }
+@media print { .top-bar, .no-print { display: none !important; } }
+
+.admin-menu { display: flex; flex-wrap: wrap; gap: .15rem; }
+.admin-menu a { padding: .4rem .75rem; border-radius: .4rem; text-decoration: none; color: #333b45; }
+.admin-menu a:hover { background: #f1f4f7; }
+.admin-menu a.active { background: #22588f; color: #fff; }
+@media (min-width: 1024px) { .admin-menu { flex-direction: column; } }
